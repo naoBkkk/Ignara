@@ -1,0 +1,1251 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+]=]
+
+-- Instances: 105 | Scripts: 8 | Modules: 4 | Tags: 0
+local G2L = {};
+
+-- StarterGui.Ignara
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["Name"] = [[Ignara]];
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+G2L["1"]["ResetOnSpawn"] = false;
+
+
+-- StarterGui.Ignara.Frame
+G2L["2"] = Instance.new("Frame", G2L["1"]);
+G2L["2"]["BorderSizePixel"] = 0;
+G2L["2"]["BackgroundColor3"] = Color3.fromRGB(35, 35, 35);
+G2L["2"]["Size"] = UDim2.new(0, 610, 0, 26);
+G2L["2"]["Position"] = UDim2.new(0.09407, 0, 0.42062, 0);
+G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.LocalScript
+G2L["3"] = Instance.new("LocalScript", G2L["2"]);
+
+
+
+-- StarterGui.Ignara.Frame.Executor
+G2L["4"] = Instance.new("Frame", G2L["2"]);
+G2L["4"]["BorderSizePixel"] = 0;
+G2L["4"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4"]["Size"] = UDim2.new(0, 610, 0, 326);
+G2L["4"]["Position"] = UDim2.new(0, 0, 0.98495, 0);
+G2L["4"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4"]["Name"] = [[Executor]];
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later)
+G2L["5"] = Instance.new("Folder", G2L["4"]);
+G2L["5"]["Name"] = [[little details (ungroup later)]];
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["6"] = Instance.new("Frame", G2L["5"]);
+G2L["6"]["BorderSizePixel"] = 0;
+G2L["6"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["6"]["Size"] = UDim2.new(0, 1, 0, 121);
+G2L["6"]["Position"] = UDim2.new(0.19836, 0, 0.62883, 0);
+G2L["6"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["7"] = Instance.new("Frame", G2L["5"]);
+G2L["7"]["BorderSizePixel"] = 0;
+G2L["7"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["7"]["Size"] = UDim2.new(0, -306, 0, -1);
+G2L["7"]["Position"] = UDim2.new(0.70164, 0, 0.6319, 0);
+G2L["7"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["8"] = Instance.new("Frame", G2L["5"]);
+G2L["8"]["BorderSizePixel"] = 0;
+G2L["8"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["8"]["Size"] = UDim2.new(0, -41, 0, -1);
+G2L["8"]["Position"] = UDim2.new(0.26721, 0, 0.89877, 0);
+G2L["8"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["9"] = Instance.new("Frame", G2L["5"]);
+G2L["9"]["BorderSizePixel"] = 0;
+G2L["9"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["9"]["Size"] = UDim2.new(0, -1, 0, 48);
+G2L["9"]["Position"] = UDim2.new(0.26885, 0, 0.74847, 0);
+G2L["9"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["a"] = Instance.new("Frame", G2L["5"]);
+G2L["a"]["BorderSizePixel"] = 0;
+G2L["a"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["a"]["Size"] = UDim2.new(0, -41, 0, -1);
+G2L["a"]["Position"] = UDim2.new(0.19836, 0, 0.74847, 0);
+G2L["a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["b"] = Instance.new("Frame", G2L["5"]);
+G2L["b"]["BorderSizePixel"] = 0;
+G2L["b"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["b"]["Size"] = UDim2.new(0, -1, 0, 23);
+G2L["b"]["Position"] = UDim2.new(0.13115, 0, 0.74847, 0);
+G2L["b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["c"] = Instance.new("Frame", G2L["5"]);
+G2L["c"]["BorderSizePixel"] = 0;
+G2L["c"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["c"]["Size"] = UDim2.new(0, 1, 0, 181);
+G2L["c"]["Position"] = UDim2.new(0.83607, 0, -0.07855, 0);
+G2L["c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["d"] = Instance.new("Frame", G2L["5"]);
+G2L["d"]["BorderSizePixel"] = 0;
+G2L["d"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["d"]["Size"] = UDim2.new(0, -1, 0, 48);
+G2L["d"]["Position"] = UDim2.new(0.70328, 0, 0.4816, 0);
+G2L["d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["e"] = Instance.new("Frame", G2L["5"]);
+G2L["e"]["BorderSizePixel"] = 0;
+G2L["e"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["e"]["Size"] = UDim2.new(0, -81, 0, -1);
+G2L["e"]["Position"] = UDim2.new(0.83607, 0, 0.4816, 0);
+G2L["e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["f"] = Instance.new("Frame", G2L["5"]);
+G2L["f"]["BorderSizePixel"] = 0;
+G2L["f"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["f"]["Size"] = UDim2.new(0, -1, 0, 73);
+G2L["f"]["Position"] = UDim2.new(0.21475, 0, -0.07855, 0);
+G2L["f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["10"] = Instance.new("Frame", G2L["5"]);
+G2L["10"]["BorderSizePixel"] = 0;
+G2L["10"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["10"]["Size"] = UDim2.new(0, -200, 0, -1);
+G2L["10"]["Position"] = UDim2.new(0.54098, 0, 0.15031, 0);
+G2L["10"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["11"] = Instance.new("Frame", G2L["5"]);
+G2L["11"]["BorderSizePixel"] = 0;
+G2L["11"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["11"]["Size"] = UDim2.new(0, -1, 0, 48);
+G2L["11"]["Position"] = UDim2.new(0.9082, 0, 0.85276, 0);
+G2L["11"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.little details (ungroup later).Frame
+G2L["12"] = Instance.new("Frame", G2L["5"]);
+G2L["12"]["BorderSizePixel"] = 0;
+G2L["12"]["BackgroundColor3"] = Color3.fromRGB(142, 63, 212);
+G2L["12"]["Size"] = UDim2.new(0, -56, 0, -1);
+G2L["12"]["Position"] = UDim2.new(0.0918, 0, 0.37117, 0);
+G2L["12"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.TextBox
+G2L["13"] = Instance.new("TextBox", G2L["4"]);
+G2L["13"]["CursorPosition"] = -1;
+G2L["13"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["13"]["BorderSizePixel"] = 0;
+G2L["13"]["TextWrapped"] = true;
+G2L["13"]["TextSize"] = 25;
+G2L["13"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["13"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["13"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["13"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["13"]["Size"] = UDim2.new(0, 590, 0, 257);
+G2L["13"]["Position"] = UDim2.new(0.01639, 0, 0.03067, 0);
+G2L["13"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["13"]["Text"] = [[]];
+G2L["13"]["BackgroundTransparency"] = 0.65;
+
+
+-- StarterGui.Ignara.Frame.Executor.Execute
+G2L["14"] = Instance.new("TextButton", G2L["4"]);
+G2L["14"]["BorderSizePixel"] = 0;
+G2L["14"]["TextSize"] = 32;
+G2L["14"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["14"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["14"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["14"]["BackgroundTransparency"] = 0.65;
+G2L["14"]["Size"] = UDim2.new(0, 178, 0, 40);
+G2L["14"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["14"]["Text"] = [[Execute]];
+G2L["14"]["Name"] = [[Execute]];
+G2L["14"]["Position"] = UDim2.new(0.01639, 0, 0.85276, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.Execute.LocalScript
+G2L["15"] = Instance.new("LocalScript", G2L["14"]);
+
+
+
+-- StarterGui.Ignara.Frame.Executor.Clear
+G2L["16"] = Instance.new("TextButton", G2L["4"]);
+G2L["16"]["BorderSizePixel"] = 0;
+G2L["16"]["TextSize"] = 32;
+G2L["16"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["16"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["16"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["16"]["BackgroundTransparency"] = 0.65;
+G2L["16"]["Size"] = UDim2.new(0, 178, 0, 40);
+G2L["16"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["16"]["Text"] = [[Clear]];
+G2L["16"]["Name"] = [[Clear]];
+G2L["16"]["Position"] = UDim2.new(0.69016, 0, 0.85276, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.Clear.LocalScript
+G2L["17"] = Instance.new("LocalScript", G2L["16"]);
+
+
+
+-- StarterGui.Ignara.Frame.Executor.Page1Button
+G2L["18"] = Instance.new("TextButton", G2L["4"]);
+G2L["18"]["BorderSizePixel"] = 0;
+G2L["18"]["TextSize"] = 23;
+G2L["18"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["18"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["18"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["18"]["BackgroundTransparency"] = 0.65;
+G2L["18"]["Size"] = UDim2.new(0, 102, 0, 40);
+G2L["18"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["18"]["Text"] = [[ServerSide]];
+G2L["18"]["Name"] = [[Page1Button]];
+G2L["18"]["Position"] = UDim2.new(0.32459, 0, 0.85276, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.Page1Button.LocalScript
+G2L["19"] = Instance.new("LocalScript", G2L["18"]);
+
+
+
+-- StarterGui.Ignara.Frame.Executor.Page2Button
+G2L["1a"] = Instance.new("TextButton", G2L["4"]);
+G2L["1a"]["BorderSizePixel"] = 0;
+G2L["1a"]["TextSize"] = 32;
+G2L["1a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1a"]["BackgroundTransparency"] = 0.65;
+G2L["1a"]["Size"] = UDim2.new(0, 100, 0, 40);
+G2L["1a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1a"]["Text"] = [[Local]];
+G2L["1a"]["Name"] = [[Page2Button]];
+G2L["1a"]["Position"] = UDim2.new(0.5082, 0, 0.85276, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.Page2Button.LocalScript
+G2L["1b"] = Instance.new("LocalScript", G2L["1a"]);
+
+
+
+-- StarterGui.Ignara.Frame.Executor.TextButton
+G2L["1c"] = Instance.new("TextButton", G2L["4"]);
+G2L["1c"]["TextStrokeTransparency"] = 0.67;
+G2L["1c"]["BorderSizePixel"] = 0;
+G2L["1c"]["TextSize"] = 19;
+G2L["1c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1c"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["1c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1c"]["Size"] = UDim2.new(0, 96, 0, 20);
+G2L["1c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1c"]["Text"] = [[BLACK SKY]];
+G2L["1c"]["Position"] = UDim2.new(0.81475, 0, -0.06215, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.TextButton.Script
+G2L["1d"] = Instance.new("Script", G2L["1c"]);
+
+
+
+-- StarterGui.Ignara.Frame.Executor.TextButton.UIGradient
+G2L["1e"] = Instance.new("UIGradient", G2L["1c"]);
+G2L["1e"]["Rotation"] = -73;
+G2L["1e"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Executor.TextButton.UICorner
+G2L["1f"] = Instance.new("UICorner", G2L["1c"]);
+
+
+
+-- StarterGui.Ignara.Frame.Executor.Info frameButton
+G2L["20"] = Instance.new("TextButton", G2L["4"]);
+G2L["20"]["BorderSizePixel"] = 0;
+G2L["20"]["TextSize"] = 32;
+G2L["20"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["20"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["20"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["20"]["BackgroundTransparency"] = 0.85;
+G2L["20"]["Size"] = UDim2.new(0, 100, 0, 26);
+G2L["20"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["20"]["Text"] = [[Info]];
+G2L["20"]["Name"] = [[Info frameButton]];
+G2L["20"]["Position"] = UDim2.new(0.6377, 0, -0.07855, 0);
+
+
+-- StarterGui.Ignara.Frame.Executor.Info frameButton.LocalScript
+G2L["21"] = Instance.new("LocalScript", G2L["20"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1
+G2L["22"] = Instance.new("Frame", G2L["2"]);
+G2L["22"]["BorderSizePixel"] = 0;
+G2L["22"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["22"]["Size"] = UDim2.new(0, 610, 0, 156);
+G2L["22"]["Position"] = UDim2.new(0, 610, 1, 0);
+G2L["22"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["22"]["Name"] = [[Page1]];
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame
+G2L["23"] = Instance.new("ScrollingFrame", G2L["22"]);
+G2L["23"]["Active"] = true;
+G2L["23"]["BorderSizePixel"] = 0;
+G2L["23"]["CanvasSize"] = UDim2.new(0, 0, 4, 0);
+G2L["23"]["CanvasPosition"] = Vector2.new(0, 469);
+G2L["23"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["23"]["Size"] = UDim2.new(0, 610, 0, 155);
+G2L["23"]["ScrollBarImageColor3"] = Color3.fromRGB(154, 52, 255);
+G2L["23"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["23"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton
+G2L["24"] = Instance.new("TextButton", G2L["23"]);
+G2L["24"]["TextStrokeTransparency"] = 0.39;
+G2L["24"]["BorderSizePixel"] = 0;
+G2L["24"]["TextSize"] = 36;
+G2L["24"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["24"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["24"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["24"]["Size"] = UDim2.new(0, 595, 0, 59);
+G2L["24"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["24"]["Text"] = [[IGNARA SKYBOX CHANGE]];
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.Script
+G2L["25"] = Instance.new("Script", G2L["24"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UIGradient
+G2L["26"] = Instance.new("UIGradient", G2L["24"]);
+G2L["26"]["Rotation"] = -73;
+G2L["26"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UICorner
+G2L["27"] = Instance.new("UICorner", G2L["24"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton
+G2L["28"] = Instance.new("TextButton", G2L["23"]);
+G2L["28"]["TextStrokeTransparency"] = 0.39;
+G2L["28"]["BorderSizePixel"] = 0;
+G2L["28"]["TextSize"] = 36;
+G2L["28"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["28"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["28"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["28"]["Size"] = UDim2.new(0, 595, 0, 59);
+G2L["28"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["28"]["Text"] = [[IGNARA DECAL SPAM]];
+G2L["28"]["Position"] = UDim2.new(0, 0, 0.11613, 0);
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.Script
+G2L["29"] = Instance.new("Script", G2L["28"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UIGradient
+G2L["2a"] = Instance.new("UIGradient", G2L["28"]);
+G2L["2a"]["Rotation"] = -73;
+G2L["2a"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UICorner
+G2L["2b"] = Instance.new("UICorner", G2L["28"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton
+G2L["2c"] = Instance.new("TextButton", G2L["23"]);
+G2L["2c"]["TextStrokeTransparency"] = 0.39;
+G2L["2c"]["BorderSizePixel"] = 0;
+G2L["2c"]["TextSize"] = 36;
+G2L["2c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2c"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["2c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2c"]["Size"] = UDim2.new(0, 595, 0, 59);
+G2L["2c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2c"]["Text"] = [[666]];
+G2L["2c"]["Position"] = UDim2.new(0, 0, 0.47, 0);
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.Script
+G2L["2d"] = Instance.new("Script", G2L["2c"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UIGradient
+G2L["2e"] = Instance.new("UIGradient", G2L["2c"]);
+G2L["2e"]["Rotation"] = -73;
+G2L["2e"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UICorner
+G2L["2f"] = Instance.new("UICorner", G2L["2c"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton
+G2L["30"] = Instance.new("TextButton", G2L["23"]);
+G2L["30"]["TextStrokeTransparency"] = 0.39;
+G2L["30"]["BorderSizePixel"] = 0;
+G2L["30"]["TextSize"] = 36;
+G2L["30"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["30"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["30"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["30"]["Size"] = UDim2.new(0, 595, 0, 59);
+G2L["30"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["30"]["Text"] = [[HEAD DECAL]];
+G2L["30"]["Position"] = UDim2.new(0, 0, 0.35, 0);
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.Script
+G2L["31"] = Instance.new("Script", G2L["30"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UIGradient
+G2L["32"] = Instance.new("UIGradient", G2L["30"]);
+G2L["32"]["Rotation"] = -73;
+G2L["32"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UICorner
+G2L["33"] = Instance.new("UICorner", G2L["30"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton
+G2L["34"] = Instance.new("TextButton", G2L["23"]);
+G2L["34"]["TextStrokeTransparency"] = 0.39;
+G2L["34"]["BorderSizePixel"] = 0;
+G2L["34"]["TextSize"] = 36;
+G2L["34"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["34"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["34"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["34"]["Size"] = UDim2.new(0, 595, 0, 59);
+G2L["34"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["34"]["Text"] = [[Hint]];
+G2L["34"]["Position"] = UDim2.new(0, 0, 0.232, 0);
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.Script
+G2L["35"] = Instance.new("Script", G2L["34"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UIGradient
+G2L["36"] = Instance.new("UIGradient", G2L["34"]);
+G2L["36"]["Rotation"] = -73;
+G2L["36"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UICorner
+G2L["37"] = Instance.new("UICorner", G2L["34"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton
+G2L["38"] = Instance.new("TextButton", G2L["23"]);
+G2L["38"]["TextStrokeTransparency"] = 0.39;
+G2L["38"]["BorderSizePixel"] = 0;
+G2L["38"]["TextSize"] = 36;
+G2L["38"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["38"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["38"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["38"]["Size"] = UDim2.new(0, 595, 0, 59);
+G2L["38"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["38"]["Text"] = [[DISCO AMBIENT]];
+G2L["38"]["Position"] = UDim2.new(0, 0, 0.59, 0);
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.Script
+G2L["39"] = Instance.new("Script", G2L["38"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UIGradient
+G2L["3a"] = Instance.new("UIGradient", G2L["38"]);
+G2L["3a"]["Rotation"] = -73;
+G2L["3a"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UICorner
+G2L["3b"] = Instance.new("UICorner", G2L["38"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton
+G2L["3c"] = Instance.new("TextButton", G2L["23"]);
+G2L["3c"]["TextStrokeTransparency"] = 0.39;
+G2L["3c"]["BorderSizePixel"] = 0;
+G2L["3c"]["TextSize"] = 36;
+G2L["3c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3c"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["3c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["3c"]["Size"] = UDim2.new(0, 595, 0, 59);
+G2L["3c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3c"]["Text"] = [[RGB FIRE ALL]];
+G2L["3c"]["Position"] = UDim2.new(0, 0, 0.71, 0);
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.Script
+G2L["3d"] = Instance.new("Script", G2L["3c"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UIGradient
+G2L["3e"] = Instance.new("UIGradient", G2L["3c"]);
+G2L["3e"]["Rotation"] = -73;
+G2L["3e"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UICorner
+G2L["3f"] = Instance.new("UICorner", G2L["3c"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton
+G2L["40"] = Instance.new("TextButton", G2L["23"]);
+G2L["40"]["TextStrokeTransparency"] = 0.39;
+G2L["40"]["BorderSizePixel"] = 0;
+G2L["40"]["TextSize"] = 36;
+G2L["40"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["40"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["40"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["40"]["Size"] = UDim2.new(0, 595, 0, 59);
+G2L["40"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["40"]["Text"] = [[IGNARA PARTICLES]];
+G2L["40"]["Position"] = UDim2.new(0, 0, 0.83, 0);
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.Script
+G2L["41"] = Instance.new("Script", G2L["40"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UIGradient
+G2L["42"] = Instance.new("UIGradient", G2L["40"]);
+G2L["42"]["Rotation"] = -73;
+G2L["42"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page1.ScrollingFrame.TextButton.UICorner
+G2L["43"] = Instance.new("UICorner", G2L["40"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page1.TextLabel
+G2L["44"] = Instance.new("TextLabel", G2L["22"]);
+G2L["44"]["BorderSizePixel"] = 0;
+G2L["44"]["TextSize"] = 34;
+G2L["44"]["BackgroundColor3"] = Color3.fromRGB(35, 35, 35);
+G2L["44"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["44"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["44"]["Size"] = UDim2.new(0, 610, 0, 26);
+G2L["44"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["44"]["Text"] = [[ServerSided]];
+G2L["44"]["Position"] = UDim2.new(0, 0, -0.16774, 0);
+
+
+-- StarterGui.Ignara.Frame.Page2
+G2L["45"] = Instance.new("Frame", G2L["2"]);
+G2L["45"]["BorderSizePixel"] = 0;
+G2L["45"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["45"]["Size"] = UDim2.new(0, 610, 0, 169);
+G2L["45"]["Position"] = UDim2.new(0, 610, 6.98495, 0);
+G2L["45"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["45"]["Name"] = [[Page2]];
+
+
+-- StarterGui.Ignara.Frame.Page2.TextLabel
+G2L["46"] = Instance.new("TextLabel", G2L["45"]);
+G2L["46"]["BorderSizePixel"] = 0;
+G2L["46"]["TextSize"] = 34;
+G2L["46"]["BackgroundColor3"] = Color3.fromRGB(35, 35, 35);
+G2L["46"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["46"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["46"]["Size"] = UDim2.new(0, 610, 0, 26);
+G2L["46"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["46"]["Text"] = [[LOCAL]];
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton
+G2L["47"] = Instance.new("TextButton", G2L["45"]);
+G2L["47"]["TextStrokeTransparency"] = 0.39;
+G2L["47"]["BorderSizePixel"] = 0;
+G2L["47"]["TextSize"] = 22;
+G2L["47"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["47"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["47"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["47"]["Size"] = UDim2.new(0, 190, 0, 31);
+G2L["47"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["47"]["Text"] = [[FLOATING PLATFORM]];
+G2L["47"]["Position"] = UDim2.new(0.01148, 0, 0.2192, 0);
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.LocalScript
+G2L["48"] = Instance.new("LocalScript", G2L["47"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UIGradient
+G2L["49"] = Instance.new("UIGradient", G2L["47"]);
+G2L["49"]["Rotation"] = -73;
+G2L["49"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UICorner
+G2L["4a"] = Instance.new("UICorner", G2L["47"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton
+G2L["4b"] = Instance.new("TextButton", G2L["45"]);
+G2L["4b"]["TextStrokeTransparency"] = 0.39;
+G2L["4b"]["BorderSizePixel"] = 0;
+G2L["4b"]["TextSize"] = 22;
+G2L["4b"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4b"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["4b"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["4b"]["Size"] = UDim2.new(0, 190, 0, 31);
+G2L["4b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4b"]["Text"] = [[SPEED]];
+G2L["4b"]["Position"] = UDim2.new(0.338, 0, 0.219, 0);
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.LocalScript
+G2L["4c"] = Instance.new("LocalScript", G2L["4b"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UIGradient
+G2L["4d"] = Instance.new("UIGradient", G2L["4b"]);
+G2L["4d"]["Rotation"] = -73;
+G2L["4d"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UICorner
+G2L["4e"] = Instance.new("UICorner", G2L["4b"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton
+G2L["4f"] = Instance.new("TextButton", G2L["45"]);
+G2L["4f"]["TextStrokeTransparency"] = 0.39;
+G2L["4f"]["BorderSizePixel"] = 0;
+G2L["4f"]["TextSize"] = 22;
+G2L["4f"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4f"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["4f"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["4f"]["Size"] = UDim2.new(0, 190, 0, 31);
+G2L["4f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4f"]["Text"] = [[empty]];
+G2L["4f"]["Position"] = UDim2.new(0.66393, 0, 0.2192, 0);
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UIGradient
+G2L["50"] = Instance.new("UIGradient", G2L["4f"]);
+G2L["50"]["Rotation"] = -73;
+G2L["50"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UICorner
+G2L["51"] = Instance.new("UICorner", G2L["4f"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton
+G2L["52"] = Instance.new("TextButton", G2L["45"]);
+G2L["52"]["TextStrokeTransparency"] = 0.39;
+G2L["52"]["BorderSizePixel"] = 0;
+G2L["52"]["TextSize"] = 22;
+G2L["52"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["52"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["52"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["52"]["Size"] = UDim2.new(0, 190, 0, 31);
+G2L["52"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["52"]["Text"] = [[empty]];
+G2L["52"]["Position"] = UDim2.new(0.01148, 0, 0.46772, 0);
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UIGradient
+G2L["53"] = Instance.new("UIGradient", G2L["52"]);
+G2L["53"]["Rotation"] = -73;
+G2L["53"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UICorner
+G2L["54"] = Instance.new("UICorner", G2L["52"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton
+G2L["55"] = Instance.new("TextButton", G2L["45"]);
+G2L["55"]["TextStrokeTransparency"] = 0.39;
+G2L["55"]["BorderSizePixel"] = 0;
+G2L["55"]["TextSize"] = 22;
+G2L["55"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["55"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["55"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["55"]["Size"] = UDim2.new(0, 190, 0, 31);
+G2L["55"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["55"]["Text"] = [[empty]];
+G2L["55"]["Position"] = UDim2.new(0.338, 0, 0.46752, 0);
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UIGradient
+G2L["56"] = Instance.new("UIGradient", G2L["55"]);
+G2L["56"]["Rotation"] = -73;
+G2L["56"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UICorner
+G2L["57"] = Instance.new("UICorner", G2L["55"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton
+G2L["58"] = Instance.new("TextButton", G2L["45"]);
+G2L["58"]["TextStrokeTransparency"] = 0.39;
+G2L["58"]["BorderSizePixel"] = 0;
+G2L["58"]["TextSize"] = 22;
+G2L["58"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["58"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["58"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["58"]["Size"] = UDim2.new(0, 190, 0, 31);
+G2L["58"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["58"]["Text"] = [[empty]];
+G2L["58"]["Position"] = UDim2.new(0.66393, 0, 0.46772, 0);
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UIGradient
+G2L["59"] = Instance.new("UIGradient", G2L["58"]);
+G2L["59"]["Rotation"] = -73;
+G2L["59"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UICorner
+G2L["5a"] = Instance.new("UICorner", G2L["58"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton
+G2L["5b"] = Instance.new("TextButton", G2L["45"]);
+G2L["5b"]["TextStrokeTransparency"] = 0.39;
+G2L["5b"]["BorderSizePixel"] = 0;
+G2L["5b"]["TextSize"] = 22;
+G2L["5b"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5b"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["5b"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["5b"]["Size"] = UDim2.new(0, 190, 0, 31);
+G2L["5b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5b"]["Text"] = [[empty]];
+G2L["5b"]["Position"] = UDim2.new(0.01148, 0, 0.71032, 0);
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UIGradient
+G2L["5c"] = Instance.new("UIGradient", G2L["5b"]);
+G2L["5c"]["Rotation"] = -73;
+G2L["5c"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UICorner
+G2L["5d"] = Instance.new("UICorner", G2L["5b"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton
+G2L["5e"] = Instance.new("TextButton", G2L["45"]);
+G2L["5e"]["TextStrokeTransparency"] = 0.39;
+G2L["5e"]["BorderSizePixel"] = 0;
+G2L["5e"]["TextSize"] = 22;
+G2L["5e"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5e"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["5e"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["5e"]["Size"] = UDim2.new(0, 190, 0, 31);
+G2L["5e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5e"]["Text"] = [[empty]];
+G2L["5e"]["Position"] = UDim2.new(0.338, 0, 0.71012, 0);
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UIGradient
+G2L["5f"] = Instance.new("UIGradient", G2L["5e"]);
+G2L["5f"]["Rotation"] = -73;
+G2L["5f"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UICorner
+G2L["60"] = Instance.new("UICorner", G2L["5e"]);
+
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton
+G2L["61"] = Instance.new("TextButton", G2L["45"]);
+G2L["61"]["TextStrokeTransparency"] = 0.39;
+G2L["61"]["BorderSizePixel"] = 0;
+G2L["61"]["TextSize"] = 22;
+G2L["61"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["61"]["BackgroundColor3"] = Color3.fromRGB(95, 31, 255);
+G2L["61"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["61"]["Size"] = UDim2.new(0, 190, 0, 31);
+G2L["61"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["61"]["Text"] = [[empty]];
+G2L["61"]["Position"] = UDim2.new(0.66393, 0, 0.71032, 0);
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UIGradient
+G2L["62"] = Instance.new("UIGradient", G2L["61"]);
+G2L["62"]["Rotation"] = -73;
+G2L["62"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 142, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.Ignara.Frame.Page2.TextButton.UICorner
+G2L["63"] = Instance.new("UICorner", G2L["61"]);
+
+
+
+-- StarterGui.Ignara.Frame.ImageLabel
+G2L["64"] = Instance.new("ImageLabel", G2L["2"]);
+G2L["64"]["BorderSizePixel"] = 0;
+G2L["64"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+-- [ERROR] cannot convert ImageContent, please report to "https://github.com/uniquadev/GuiToLuaConverter/issues"
+G2L["64"]["Image"] = [[rbxassetid://110192421412539]];
+G2L["64"]["Size"] = UDim2.new(0, 152, 0, 25);
+G2L["64"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["64"]["BackgroundTransparency"] = 1;
+G2L["64"]["Position"] = UDim2.new(0.37541, 0, 0, 0);
+
+
+-- StarterGui.Ignara.Frame.TextLabel
+G2L["65"] = Instance.new("TextLabel", G2L["2"]);
+G2L["65"]["TextStrokeTransparency"] = 0;
+G2L["65"]["BorderSizePixel"] = 0;
+G2L["65"]["TextSize"] = 32;
+G2L["65"]["TextStrokeColor3"] = Color3.fromRGB(96, 44, 200);
+G2L["65"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["65"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["65"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["65"]["BackgroundTransparency"] = 1;
+G2L["65"]["Size"] = UDim2.new(0, 53, 0, 26);
+G2L["65"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["65"]["Text"] = [[0.5]];
+
+
+-- StarterGui.Ignara.Frame.info frame
+G2L["66"] = Instance.new("Frame", G2L["2"]);
+G2L["66"]["BorderSizePixel"] = 5;
+G2L["66"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["66"]["Size"] = UDim2.new(0, 605, 0, 169);
+G2L["66"]["Position"] = UDim2.new(0, 610, -6.51505, 0);
+G2L["66"]["BorderColor3"] = Color3.fromRGB(35, 35, 35);
+G2L["66"]["Name"] = [[info frame]];
+
+
+-- StarterGui.Ignara.Frame.info frame.TextLabel
+G2L["67"] = Instance.new("TextLabel", G2L["66"]);
+G2L["67"]["BorderSizePixel"] = 0;
+G2L["67"]["TextSize"] = 34;
+G2L["67"]["BackgroundColor3"] = Color3.fromRGB(35, 35, 35);
+G2L["67"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["67"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["67"]["Size"] = UDim2.new(0, 610, 0, 26);
+G2L["67"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["67"]["Text"] = [[INFO]];
+
+
+-- StarterGui.Ignara.Frame.info frame.TextLabel
+G2L["68"] = Instance.new("TextLabel", G2L["66"]);
+G2L["68"]["TextWrapped"] = true;
+G2L["68"]["BorderSizePixel"] = 0;
+G2L["68"]["TextSize"] = 23;
+G2L["68"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["68"]["BackgroundColor3"] = Color3.fromRGB(35, 35, 35);
+G2L["68"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["68"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["68"]["BackgroundTransparency"] = 1;
+G2L["68"]["Size"] = UDim2.new(0, 605, 0, 96);
+G2L["68"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["68"]["Text"] = [[Made in 06.09.2025 by nao, the idea of the executor was to be similar to rc7, although ignara doesnt execute server sided, i can make it server sided but it won't execute, because the vulns allow local script so its only local, thats why i wanted to make it work, but not break it.]];
+G2L["68"]["Position"] = UDim2.new(0, 0, 0.15385, 0);
+
+
+-- StarterGui.Ignara.Frame.info frame.TextLabel
+G2L["69"] = Instance.new("TextLabel", G2L["66"]);
+G2L["69"]["TextWrapped"] = true;
+G2L["69"]["BorderSizePixel"] = 0;
+G2L["69"]["TextSize"] = 23;
+G2L["69"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["69"]["BackgroundColor3"] = Color3.fromRGB(35, 35, 35);
+G2L["69"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["69"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["69"]["BackgroundTransparency"] = 1;
+G2L["69"]["Size"] = UDim2.new(0, 610, 0, 28);
+G2L["69"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["69"]["Text"] = [[ Huge credits to: pve, 0rbkidd, and 99 for making this possible]];
+G2L["69"]["Position"] = UDim2.new(0, 0, 0.86391, 0);
+
+
+-- StarterGui.Ignara.Frame.LocalScript
+local function C_3()
+local script = G2L["3"];
+	-- LocalScript inside the Frame you want to drag
+	local frame = script.Parent
+	local UserInputService = game:GetService("UserInputService")
+	local RunService = game:GetService("RunService")
+	
+	-- Settings
+	local smoothness = 0.25 -- lower = smoother, higher = snappier
+	
+	-- Internal values
+	local dragging = false
+	local dragStart
+	local startPos
+	local targetPos = frame.Position
+	
+	-- When mouse pressed on frame
+	frame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			dragging = true
+			dragStart = input.Position
+			startPos = frame.Position
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	-- Update target position while dragging
+	UserInputService.InputChanged:Connect(function(input)
+		if dragging and input.UserInputType == Enum.UserInputType.MouseMovement then
+			local delta = input.Position - dragStart
+			targetPos = UDim2.new(
+				startPos.X.Scale, startPos.X.Offset + delta.X,
+				startPos.Y.Scale, startPos.Y.Offset + delta.Y
+			)
+		end
+	end)
+	
+	-- Smoothly move frame
+	RunService.RenderStepped:Connect(function()
+		frame.Position = UDim2.new(
+			frame.Position.X.Scale,
+			frame.Position.X.Offset + (targetPos.X.Offset - frame.Position.X.Offset) * smoothness,
+			frame.Position.Y.Scale,
+			frame.Position.Y.Offset + (targetPos.Y.Offset - frame.Position.Y.Offset) * smoothness
+		)
+	end)
+	
+end;
+task.spawn(C_3);
+-- StarterGui.Ignara.Frame.Executor.Execute.LocalScript
+local function C_15()
+local script = G2L["15"];
+	local StarterGui = game:GetService("StarterGui")
+	local executeBtn = script.Parent
+	local frame = executeBtn.Parent
+	local textBox = frame:WaitForChild("TextBox")
+	
+	local function notify(title, text)
+		StarterGui:SetCore("SendNotification", {
+			Title = title,
+			Text = text,
+			Duration = 3
+		})
+	end
+	
+	executeBtn.MouseButton1Click:Connect(function()
+		local code = textBox.Text
+		if code == "" then
+			notify("Executor", "No code to run!")
+			return
+		end
+	
+		-- ⚠️ loadstring works in Studio only if LoadStringEnabled is true
+		local success, err = pcall(function()
+			local func = loadstring(code)
+			if func then
+				func()
+			end
+		end)
+	
+		if success then
+			notify("Executor", "Code executed!")
+		else
+			notify("Executor", "Error: " .. tostring(err))
+		end
+	end)
+	
+end;
+task.spawn(C_15);
+-- StarterGui.Ignara.Frame.Executor.Clear.LocalScript
+local function C_17()
+local script = G2L["17"];
+	local StarterGui = game:GetService("StarterGui")
+	local clearBtn = script.Parent
+	local frame = clearBtn.Parent
+	local textBox = frame:WaitForChild("TextBox")
+	
+	local function notify(title, text)
+		StarterGui:SetCore("SendNotification", {
+			Title = title,
+			Text = text,
+			Duration = 3
+		})
+	end
+	
+	clearBtn.MouseButton1Click:Connect(function()
+		textBox.Text = ""
+		notify("Executor", "Textbox cleared!")
+	end)
+	
+end;
+task.spawn(C_17);
+-- StarterGui.Ignara.Frame.Executor.Page1Button.LocalScript
+local function C_19()
+local script = G2L["19"];
+	-- LocalScript inside a toggle button
+	
+	local TweenService = game:GetService("TweenService")
+	
+	local button = script.Parent
+	local buttonsFrame = button.Parent
+	local mainFrame = buttonsFrame.Parent
+	local page1 = mainFrame:WaitForChild("Page1")
+	
+	-- Save final resting position (where Page1 sits in Studio)
+	local finalPos = page1.Position
+	
+	-- Initialize state once
+	if page1:GetAttribute("IsOpen") == nil then
+		page1:SetAttribute("IsOpen", false)
+		page1.Visible = false
+		-- Start hidden off to the left
+		page1.Position = UDim2.new(finalPos.X.Scale, -page1.AbsoluteSize.X, finalPos.Y.Scale, finalPos.Y.Offset)
+	end
+	
+	button.MouseButton1Click:Connect(function()
+		local isOpen = page1:GetAttribute("IsOpen")
+	
+		if not isOpen then
+			-- Slide in
+			page1.Visible = true
+			local tween = TweenService:Create(page1, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				Position = finalPos
+			})
+			tween:Play()
+		else
+			-- Slide out
+			local tween = TweenService:Create(page1, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+				Position = UDim2.new(finalPos.X.Scale, -page1.AbsoluteSize.X, finalPos.Y.Scale, finalPos.Y.Offset)
+			})
+			tween:Play()
+			tween.Completed:Wait()
+			page1.Visible = false
+		end
+	
+		page1:SetAttribute("IsOpen", not isOpen)
+	end)
+	
+end;
+task.spawn(C_19);
+-- StarterGui.Ignara.Frame.Executor.Page2Button.LocalScript
+local function C_1b()
+local script = G2L["1b"];
+	-- LocalScript inside a toggle button
+	
+	local TweenService = game:GetService("TweenService")
+	
+	local button = script.Parent
+	local buttonsFrame = button.Parent
+	local mainFrame = buttonsFrame.Parent
+	local page2 = mainFrame:WaitForChild("Page2")
+	
+	-- Save final resting position (where Page1 sits in Studio)
+	local finalPos = page2.Position
+	
+	-- Initialize state once
+	if page2:GetAttribute("IsOpen") == nil then
+		page2:SetAttribute("IsOpen", false)
+		page2.Visible = false
+		-- Start hidden off to the left
+		page2.Position = UDim2.new(finalPos.X.Scale, -page2.AbsoluteSize.X, finalPos.Y.Scale, finalPos.Y.Offset)
+	end
+	
+	button.MouseButton1Click:Connect(function()
+		local isOpen = page2:GetAttribute("IsOpen")
+	
+		if not isOpen then
+			-- Slide in
+			page2.Visible = true
+			local tween = TweenService:Create(page2, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				Position = finalPos
+			})
+			tween:Play()
+		else
+			-- Slide out
+			local tween = TweenService:Create(page2, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+				Position = UDim2.new(finalPos.X.Scale, -page2.AbsoluteSize.X, finalPos.Y.Scale, finalPos.Y.Offset)
+			})
+			tween:Play()
+			tween.Completed:Wait()
+			page2.Visible = false
+		end
+	
+		page2:SetAttribute("IsOpen", not isOpen)
+	end)
+	
+end;
+task.spawn(C_1b);
+-- StarterGui.Ignara.Frame.Executor.Info frameButton.LocalScript
+local function C_21()
+local script = G2L["21"];
+	-- LocalScript inside a toggle button
+	
+	local TweenService = game:GetService("TweenService")
+	
+	local button = script.Parent
+	local buttonsFrame = button.Parent
+	local mainFrame = buttonsFrame.Parent
+	local page2 = mainFrame:WaitForChild("info frame")
+	
+	-- Save final resting position (where Page1 sits in Studio)
+	local finalPos = page2.Position
+	
+	-- Initialize state once
+	if page2:GetAttribute("IsOpen") == nil then
+		page2:SetAttribute("IsOpen", false)
+		page2.Visible = false
+		-- Start hidden off to the left
+		page2.Position = UDim2.new(finalPos.X.Scale, -page2.AbsoluteSize.X, finalPos.Y.Scale, finalPos.Y.Offset)
+	end
+	
+	button.MouseButton1Click:Connect(function()
+		local isOpen = page2:GetAttribute("IsOpen")
+	
+		if not isOpen then
+			-- Slide in
+			page2.Visible = true
+			local tween = TweenService:Create(page2, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				Position = finalPos
+			})
+			tween:Play()
+		else
+			-- Slide out
+			local tween = TweenService:Create(page2, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+				Position = UDim2.new(finalPos.X.Scale, -page2.AbsoluteSize.X, finalPos.Y.Scale, finalPos.Y.Offset)
+			})
+			tween:Play()
+			tween.Completed:Wait()
+			page2.Visible = false
+		end
+	
+		page2:SetAttribute("IsOpen", not isOpen)
+	end)
+	
+end;
+task.spawn(C_21);
+-- StarterGui.Ignara.Frame.Page2.TextButton.LocalScript
+local function C_48()
+local script = G2L["48"];
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local RunService = game:GetService("RunService")
+	
+	button.MouseButton1Click:Connect(function()
+		local player = Players.LocalPlayer
+		local char = player.Character or player.CharacterAdded:Wait()
+		local hrp = char:WaitForChild("HumanoidRootPart")
+	
+		-- Create cylinder platform
+		local platform = Instance.new("Part")
+	
+		platform.Size = Vector3.new(0.5, 8, 8) -- wide, flat like a CD
+		platform.Shape = Enum.PartType.Cylinder
+		platform.Transparency = 0.5
+		platform.Color = Color3.fromRGB(250, 174, 255)
+		platform.Anchored = true
+		platform.CanCollide = true -- collision enabled
+		platform.Material = Enum.Material.Plastic
+		platform.Parent = workspace
+	
+		-- Rotate cylinder to lie flat (X/Z plane)
+		platform.Orientation = Vector3.new(0, 0, 90)
+	
+		-- Smooth follow offset
+		local offset = Vector3.new(0, 2, 0)
+		local smoothSpeed = 0.1
+	
+		-- Update platform position every frame with slight delay
+		RunService.RenderStepped:Connect(function(dt)
+			local targetPos = hrp.Position - offset
+			platform.Position = platform.Position:Lerp(targetPos, smoothSpeed)
+		end)
+	end)
+	
+end;
+task.spawn(C_48);
+-- StarterGui.Ignara.Frame.Page2.TextButton.LocalScript
+local function C_4c()
+local script = G2L["4c"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local player = game:GetService("Players").LocalPlayer
+		local character = player.Character or player.CharacterAdded:Wait()
+		local humanoid = character:WaitForChild("Humanoid")
+	
+		local speed = 100
+		humanoid.WalkSpeed = speed
+	
+		humanoid:GetPropertyChangedSignal("WalkSpeed"):Connect(function()
+			if humanoid.WalkSpeed ~= speed then
+				humanoid.WalkSpeed = speed
+			end
+		end) 
+	end)
+	
+end;
+task.spawn(C_4c);
+
+return G2L["1"], require;
